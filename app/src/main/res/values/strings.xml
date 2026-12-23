@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="channel_gps_tracking_name">GPS Run Tracking</string>
+    <string name="channel_gps_tracking_description">Ongoing distance, pace, and elapsed time during active cardio sessions.</string>
+    <string name="channel_rest_timer_name">Rest Timer</string>
+    <string name="channel_rest_timer_description">Rest countdown alerts between strength sets.</string>
+</resources>

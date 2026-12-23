@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer instrument tick frame -->
+    <path
+        android:pathData="M34,34 L42,34 M34,34 L34,42 M74,34 L66,34 M74,34 L74,42 M34,74 L42,74 M34,74 L34,66 M74,74 L66,74 M74,74 L74,66"
+        android:strokeWidth="2.5"
+        android:strokeColor="#282D38"
+        android:strokeLineCap="square" />
+    <!-- Precision baseline -->
+    <path
+        android:pathData="M30,66 L78,66"
+        android:strokeWidth="2"
+        android:strokeColor="#ECEFF4"
+        android:strokeLineCap="square" />
+    <!-- Signal Amber telemetry bars & peak trace -->
+    <path
+        android:fillColor="#E5A93C"
+        android:pathData="M34,54h6v10h-6zM44,46h6v18h-6zM54,36h6v28h-6zM64,48h6v16h-6z" />
+    <!-- Crisp reference point above peak -->
+    <path
+        android:fillColor="#ECEFF4"
+        android:pathData="M54,30h6v3h-6z" />
+</vector>
