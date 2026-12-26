@@ -80,6 +80,7 @@ class GpsTrackingService : Service() {
     private var settingsJob: Job? = null
     private var isFinishing = false
 
+    @Volatile
     private var unitSystem: UnitSystem = UnitSystem.METRIC
     private var accumulatedActiveMs: Long = 0L
     private var segmentStartRealtimeMs: Long = 0L

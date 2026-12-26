@@ -111,6 +111,8 @@ fun OsmMapView(
         mapView.onResume()
         onDispose {
             lifecycleOwner.lifecycle.removeObserver(observer)
+            mapView.setOnTouchListener(null)
+            mapView.overlays.clear()
             mapView.onPause()
             mapView.onDetach()
         }
